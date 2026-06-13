@@ -1,0 +1,18 @@
+services:
+
+  optimizer:
+
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+
+    container_name: route_optimizer
+
+    working_dir: /app
+
+    env_file:
+      - ../.env
+
+    tty: true
+
+    stdin_open: true
